@@ -1,8 +1,12 @@
 # Story Ledger · 长篇故事台账
 
-[中文](#中文)
+[中文](#中文) · [Try the example](#install-and-try) · [Report a problem](https://github.com/lucha0404/story-ledger/issues/new)
 
-Keep a story's characters, relationships, objects, facts and unresolved questions in a local JSON file. Replace a chapter and Story Ledger rebuilds the current state by replaying all saved chapters in numerical order.
+**Who has the key after you rewrite chapter one?** Story Ledger is a Python library that rebuilds a story's current state from the changes you record for each chapter.
+
+In the [example](examples/revise.py), Mira finds a key and a map in chapter one. In chapter two she gives Sol the key. Remove the map from chapter one and replay the story. The question of who drew the map disappears, and Sol still has the key.
+
+第一章里米拉捡到钥匙和地图，第二章把钥匙交给索尔。改稿时删掉第一章的地图，台账会重新计算。地图和「谁画了地图」这条伏笔消失了，钥匙仍在索尔手里。这个 [Python 示例](examples/revise.py)可以直接运行。
 
 ## Install and try
 
