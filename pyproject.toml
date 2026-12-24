@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "story-ledger"
+version = "0.1.0"
+description = "Rebuild story continuity from chapter-by-chapter changes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "lucha0404"}]
+
+[project.urls]
+Repository = "https://github.com/lucha0404/story-ledger"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["story_ledger"]
